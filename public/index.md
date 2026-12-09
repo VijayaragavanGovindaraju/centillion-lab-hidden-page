@@ -12,8 +12,8 @@ metrics:
   governance_pillars: "04"
   audit_lineage_rbac: "100%"
 endpoints:
-  - /index.md
-  - /llms.txt
+  - /workbench/index.md
+  - /workbench/llms.txt
 ---
 
 # Centillion Labs — Operational intelligence at mission speed.

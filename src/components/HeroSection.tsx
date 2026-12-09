@@ -207,14 +207,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ selectOffering }) => {
               <span>Booking engagements Q1&apos;27</span>
             </span>
             <a
-              href="/index.md"
+              href="/workbench/index.md"
               type="text/markdown"
               data-ds
               data-magnetic
               data-cursor="OPEN"
               className="ds-sticker ds-hero-md-btn"
               aria-label="View page as Markdown"
-              title="View as Markdown (/index.md)"
+              title="View as Markdown (/workbench/index.md)"
             >
               <svg
                 className="ds-hero-md-icon"

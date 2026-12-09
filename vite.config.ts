@@ -41,7 +41,8 @@ function prefersMarkdown(acceptHeader: string | undefined): boolean {
 
 function attachMarkdownMiddleware(middlewares: MiddlewareStack, publicDir: string): void {
   middlewares.use((req: IncomingMessage, res: ServerResponse, next: () => void) => {
-    const pathname = (req.url || '/').split('?')[0];
+    const rawPathname = (req.url || '/').split('?')[0];
+    const pathname = rawPathname.replace(/^\/workbench(?=\/|$)/, '') || '/';
     const isMarkdownRoute = pathname === '/index.md' || pathname === '/home.md' || pathname === '/.md';
     const isLlmsRoute = pathname === '/llms.txt';
 
@@ -92,6 +93,7 @@ function agenticMarkdownPlugin(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "/workbench/",
   plugins: [react(), tailwindcss(), agenticMarkdownPlugin()],
   build: {
     chunkSizeWarningLimit: 550,

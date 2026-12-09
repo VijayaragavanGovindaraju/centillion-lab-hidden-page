@@ -235,7 +235,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/index.md" data-ds className="ds-footer-link">
+                <a href="/workbench/index.md" data-ds className="ds-footer-link">
                   View as Markdown
                 </a>
               </li>

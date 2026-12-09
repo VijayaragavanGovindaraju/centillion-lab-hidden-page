@@ -23,8 +23,8 @@ Centillion Labs is an independent implementation, architecture, and governance p
 - Graph Nodes: Palantir Foundry, Enterprise Ontology, AIP Logic & Evals, OSDK, Cloud Lakehouses, Pharma Clinical Systems, BFSI Risk Graphs
 
 ## Canonical Endpoints
-- Web: /
-- Markdown: /index.md
+- Web: /workbench/
+- Markdown: /workbench/index.md
 - Contact: connect@centillionlabs.com
 
 Note: Centillion Labs is an independent consultancy. Palantir, Foundry, and AIP are trademarks of Palantir Technologies Inc.
