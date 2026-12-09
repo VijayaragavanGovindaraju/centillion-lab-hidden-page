@@ -1,49 +1,9 @@
 {
   "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": ".*text/(x-)?markdown.*"
-        }
-      ],
-      "destination": "/index.md"
-    },
-    {
-      "source": "/home.md",
-      "destination": "/index.md"
-    },
-    {
-      "source": "/.md",
-      "destination": "/index.md"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/index.md",
-      "headers": [
-        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
-        { "key": "X-Robots-Tag", "value": "all" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" },
-        { "key": "Vary", "value": "Accept" }
-      ]
-    },
-    {
-      "source": "/llms.txt",
-      "headers": [
-        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-        { "key": "X-Robots-Tag", "value": "all" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" },
-        { "key": "Vary", "value": "Accept" }
-      ]
-    },
-    {
-      "source": "/",
-      "headers": [
-        { "key": "Vary", "value": "Accept" }
-      ]
-    }
+    { "source": "/workbench/assets/(.*)", "destination": "/assets/$1" },
+    { "source": "/workbench/index.md", "destination": "/index.md" },
+    { "source": "/workbench/llms.txt", "destination": "/llms.txt" },
+    { "source": "/workbench/(.*)", "destination": "/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
