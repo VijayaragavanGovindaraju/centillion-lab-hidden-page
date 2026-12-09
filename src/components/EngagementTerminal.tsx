@@ -37,7 +37,7 @@ const PRIORITY_OPTIONS = [
   {
     id: 'latency',
     title: 'Low-latency Ontology pipelines',
-    desc: 'Stabilize high-concurrency Spark & streaming pipelines with Data Health SLAs.',
+    desc: 'Stabilize high-concurrency Spark and streaming pipelines with Data Health SLAs.',
   },
   {
     id: 'finops',
@@ -52,12 +52,12 @@ const PRIORITY_OPTIONS = [
   {
     id: 'lakehouse',
     title: 'Federated Cloud Lakehouse & Ontology',
-    desc: 'Connect Cloud Lakehouses, clinical, and risk feeds via Data Connection Virtual Tables.',
+    desc: 'Connect Cloud Lakehouses with clinical and risk data feeds using Data Connection Virtual Tables.',
   },
   {
     id: 'handover',
     title: 'Structured internal team ownership',
-    desc: 'Pair principal delivery with runbooks and enablement so internal engineers own operations.',
+    desc: 'Pair principal delivery with runbooks and enablement so internal engineers can take ownership of operations.',
   },
 ] as const;
 
@@ -517,7 +517,7 @@ export function EngagementTerminal() {
             {step === 1 && (
               <div>
                 <h2 id="scope-builder-title" className="ds-question-title">
-                  Which offerings &amp; scale do you need?
+                  Which offerings and deployment scale do you need?
                 </h2>
                 <p className="ds-question-helper">
                   Toggle one or more core practices below, then set your deployment scale.
@@ -596,7 +596,7 @@ export function EngagementTerminal() {
                   Which three priorities matter most?
                 </h2>
                 <p className="ds-question-helper">
-                  Pick up to 3 outcomes — numbered 1, 2, 3 in the order chosen.
+                  Pick up to three outcomes. They’re numbered in the order you select them.
                 </p>
 
                 <div className="ds-option-list" role="group" aria-label="Engagement priorities">
@@ -656,7 +656,7 @@ export function EngagementTerminal() {
                   Review your scoped brief.
                 </h2>
                 <p className="ds-question-helper">
-                  Confirm your selections below and send directly to Centillion Labs principals.
+                  Confirm your selections below and send the brief directly to Centillion Labs principals.
                 </p>
 
                 <ol className="ds-clean-summary" aria-label="Scope summary">
@@ -769,8 +769,8 @@ export function EngagementTerminal() {
 
                 <h2 className="ds-question-title mt-6">Brief received</h2>
                 <p className="ds-question-helper">
-                  Reference number <strong>{submittedCode}</strong> prepared for {contact.email}.
-                  Use copy or export below for internal sharing.
+                  Reference number <strong>{submittedCode}</strong> is ready for {contact.email}.
+                  Copy or export the brief below to share it internally.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -845,7 +845,7 @@ export function EngagementTerminal() {
           </div>
 
           <p className="ds-scope-hint">
-            Enter next · Backspace back · 1 to 6 select
+            Enter to continue · Backspace to go back · 1–6 to select
           </p>
 
           <div>

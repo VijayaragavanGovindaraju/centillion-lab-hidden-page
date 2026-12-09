@@ -23,10 +23,10 @@ const DIVE_LAYERS: DeepScrollLayer[] = [
         <div className="ds-col-7">
           <span className="ds-sticker mb-4">LAYER 01 // DATA FOUNDATION</span>
           <h2 className="ds-type-h2 mb-3">
-            Unify fragmented <em className="kw-paren">sources</em> at ingest.
+            Unify fragmented <em className="kw-paren">sources</em> at ingestion.
           </h2>
           <p className="ds-type-lead max-w-xl m-0">
-            Cloud Lakehouses, Pharma Clinical Systems, and BFSI Risk Graphs reconciled into
+            Cloud Lakehouses, Pharma Clinical Systems, and BFSI Risk Graphs are reconciled into
             governed Foundry &amp; Ontology datasets.
           </p>
         </div>
@@ -47,11 +47,11 @@ const DIVE_LAYERS: DeepScrollLayer[] = [
         <div className="ds-col-7">
           <span className="ds-sticker mb-4">LAYER 02 // PROCESSING &amp; GOVERNANCE</span>
           <h2 className="ds-type-h2 mb-3">
-            Distributed <em className="kw-paren">compute</em> with zero-trust policy.
+            Distributed <em className="kw-paren">compute</em> with a zero-trust policy.
           </h2>
           <p className="ds-type-lead max-w-xl m-0">
-            Elastic Spark transforms, Git-branched datasets, Mandatory Access Controls, and
-            04 Governance Pillars enforced across business units.
+            Elastic Spark transforms and Git-branched datasets operate under Mandatory Access Controls
+            and the four governance pillars across business units.
           </p>
         </div>
         <div className="ds-col-5 flex flex-wrap gap-2.5 sm:justify-end">
@@ -74,7 +74,7 @@ const DIVE_LAYERS: DeepScrollLayer[] = [
             Kinetic <em className="kw-paren">actions</em> in production.
           </h2>
           <p className="ds-type-lead max-w-xl m-0">
-            Bind Semantic &amp; Kinetic Ontology, Vector Store RAG, and AIP Logic &amp; Evals
+            Bind the Semantic &amp; Kinetic Ontology, Vector Store RAG, AIP Logic, and AIP Evals
             directly to frontline Workshop and OSDK workflows.
           </p>
         </div>
@@ -204,7 +204,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ selectOffering }) => {
           <div className="ds-hero-top-right">
             <span className="ds-sticker" data-hero-parallax="-0.6">
               <span className="ds-status-dot" aria-hidden="true" />
-              <span>Booking engagements Q1&apos;27</span>
+              <span>Booking engagements for Q1 2027</span>
             </span>
             <a
               href="/workbench/index.md"
@@ -257,7 +257,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ selectOffering }) => {
             </h1>
 
             <p className="ds-type-lead ds-hero-lead">
-              Centillion Labs deploys Palantir Foundry &amp; AIP—fusing enterprise data, models,
+              Centillion Labs deploys Palantir Foundry and Palantir AIP to fuse enterprise data, models,
               and Ontology workflows into a single living decision platform.
             </p>
 
@@ -327,7 +327,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ selectOffering }) => {
             layers={DIVE_LAYERS}
             closingContent={COLLAPSED_STACK}
             scrollDistanceVh={210}
-            ariaLabel="Scroll to dive through Data, Cloud, and AI layers"
+            ariaLabel="Scroll through the Data, Cloud, and AI layers"
           />
         </div>
       </div>

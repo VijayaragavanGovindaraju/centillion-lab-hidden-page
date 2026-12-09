@@ -157,7 +157,7 @@ export function Workbench({
             </h2>
 
             <p className="ds-type-lead ds-section-sub">
-              Explore live data flows from raw ingestion to semantic ontology objects and
+              Explore live data flows from raw data ingestion to semantic ontology objects and
               permissioned AIP actions.
             </p>
           </div>

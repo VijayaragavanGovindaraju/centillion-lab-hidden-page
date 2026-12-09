@@ -14,7 +14,7 @@ const ENGAGEMENT_PHASES = [
     title: 'Discover',
     focus: 'Ambition audit, source inventory & acceptance criteria',
     summary:
-      'Audit source estates across Cloud Lakehouses, Pharma Clinical Systems, and BFSI Risk Graphs; prioritize measurable decisions with accountable owners and compliance boundaries.',
+      'Audit data sources across Cloud Lakehouses, Pharma Clinical Systems, and BFSI Risk Graphs. Prioritize measurable decisions with accountable owners and compliance boundaries.',
     deliverables: [
       blueprintDeliverables['01'][0],
       blueprintDeliverables['03'][0],
@@ -25,9 +25,9 @@ const ENGAGEMENT_PHASES = [
   {
     day: 'Phase 02',
     title: 'Architect',
-    focus: 'Ontology modeling, Lakehouse topology & model risk review',
+    focus: 'Ontology modeling, lakehouse topology & model risk review',
     summary:
-      'Design semantic object types, Foundry permissions, Data Connection pipelines, and responsible AIP Evals sets before writing production code.',
+      'Design semantic object types, Foundry permissions, Data Connection pipelines, and AIP Evals suites before writing production code.',
     deliverables: [
       blueprintDeliverables['02'][0],
       blueprintDeliverables['02'][1],
@@ -40,21 +40,21 @@ const ENGAGEMENT_PHASES = [
     title: 'Build',
     focus: 'Replayable pipelines, entity graphs & governed AI actions',
     summary:
-      'Ship high-throughput Spark, TypeScript, Python, and Foundry/AIP pipelines with deterministic quality checks, retrieval citations, and human approval gates.',
+      'Ship high-throughput pipelines for Palantir Foundry and Palantir AIP using Spark, TypeScript, and Python, with deterministic quality checks, retrieval citations, and human approval gates.',
     deliverables: [
       blueprintDeliverables['01'][1],
       blueprintDeliverables['01'][2],
       blueprintDeliverables['02'][2],
       blueprintDeliverables['03'][2],
     ],
-    gate: 'Canary partition pass & evaluated operator acceptance suite',
+    gate: 'Successful canary test and completed operator acceptance suite',
   },
   {
     day: 'Phase 04',
     title: 'Govern',
     focus: 'FinOps guardrails, access reviews & production observability',
     summary:
-      'Enforce budget thresholds, spend attribution, automated CI/CD rollback rehearsals, and continuous model/data drift monitoring across environments.',
+      'Enforce budget thresholds, spend attribution, automated CI/CD rollback rehearsals, and continuous monitoring for model and data drift across environments.',
     deliverables: [
       blueprintDeliverables['02'][3],
       blueprintDeliverables['04'][1],
@@ -67,7 +67,7 @@ const ENGAGEMENT_PHASES = [
     title: 'Handover',
     focus: 'Runbooks, value scorecard & internal team enablement',
     summary:
-      'Pair hands-on Centillion Labs architects with your engineering teams to transfer runbooks, operating ownership, and measurable value scorecards.',
+      'Pair Centillion Labs architects with your engineering teams to hand over runbooks, operational ownership, and value scorecards with measurable outcomes.',
     deliverables: [
       blueprintDeliverables['01'][3],
       blueprintDeliverables['03'][3],
@@ -212,8 +212,8 @@ export function ProcessTimeline() {
               </h2>
 
               <p className="ds-type-lead ds-section-sub">
-                A scroll-pinned agenda moving enterprises from discovery through architecture,
-                build, governance, and full internal handover.
+                The engagement moves from discovery through architecture, implementation, and governance
+                to full internal handover.
               </p>
             </div>
           </header>

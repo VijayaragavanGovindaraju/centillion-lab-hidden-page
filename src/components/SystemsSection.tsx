@@ -164,8 +164,8 @@ export function SystemsSection({ ref }: SystemsSectionProps) {
             </h2>
 
             <p className="ds-type-lead ds-section-sub">
-              Snap the four practice tiles together, then click any piece to expand via Flip and dive
-              through its sub-offerings.
+              Snap the four practice tiles together, then click any tile to expand it and explore
+              its sub-offerings.
             </p>
           </div>
         </header>
@@ -202,7 +202,7 @@ export function SystemsSection({ ref }: SystemsSectionProps) {
                 onClick={closeOffering}
               >
                 <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                <RollText text="Re-assemble platform" />
+                <RollText text="Reassemble platform" />
               </button>
 
               <div className="flex flex-wrap gap-2">
@@ -296,7 +296,7 @@ export function SystemsSection({ ref }: SystemsSectionProps) {
             {/* Sub-offerings dive inside expanded detail via <DeepScroll> */}
             <div className="mt-10 pt-8 border-t border-[var(--ds-border)]">
               <span className="ds-type-micro block mb-4">
-                SUB-OFFERINGS DIVE // SCROLL THROUGH STAGES 01–0{subLayers.length}
+                SUB-OFFERINGS // SCROLL THROUGH STAGES 01–0{subLayers.length}
               </span>
               <DeepScroll
                 key={expandedProject.id}
@@ -305,10 +305,10 @@ export function SystemsSection({ ref }: SystemsSectionProps) {
                 closingContent={
                   <div className="flex flex-col items-start gap-4">
                     <span className="ds-sticker ds-sticker--inverted">
-                      READY TO RE-ASSEMBLE
+                      READY TO REASSEMBLE
                     </span>
                     <h4 className="ds-type-h3 m-0">
-                      All {subLayers.length} sub-stages integrate back into the core platform.
+                      All {subLayers.length} substages fit into the core platform.
                     </h4>
                     <button
                       type="button"
@@ -317,11 +317,11 @@ export function SystemsSection({ ref }: SystemsSectionProps) {
                       className="ds-btn-primary"
                       onClick={closeOffering}
                     >
-                      <RollText text="Collapse back to platform puzzle" />
+                      <RollText text="Return to the platform puzzle" />
                     </button>
                   </div>
                 }
-                ariaLabel="Sub-offerings depth dive"
+                ariaLabel="Explore sub-offerings"
               />
             </div>
           </div>

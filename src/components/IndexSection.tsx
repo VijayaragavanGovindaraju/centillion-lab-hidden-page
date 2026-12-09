@@ -15,22 +15,22 @@ type FaqCategory = (typeof FAQ_CATEGORIES)[number];
 const FAQ_DATA: Record<FaqCategory, Array<{ q: string; a: string }>> = {
   General: [
     {
-      q: 'What platforms does Centillion Labs specialize in?',
-      a: 'Centillion Labs implements, architects, and governs Palantir Foundry & AIP—mapping the 5-Layer Foundry Stack, Semantic & Kinetic Ontology, 10 Core Modules, and Cloud Lakehouses.',
+      q: 'Which platforms does Centillion Labs specialize in?',
+      a: 'Centillion Labs is an independent implementation, architecture, and governance partner for Palantir Foundry and Palantir AIP. Our architectures map to the 5-Layer Foundry Stack, Semantic & Kinetic Ontology, 10 Core Modules, and Cloud Lakehouses.',
     },
     {
       q: 'Which industries do your blueprints target?',
-      a: 'Our core practice areas focus on Pharma Clinical Systems (GxP/HIPAA), BFSI Risk Graphs (AML, KYC, underwriting), and Semantic & Kinetic Ontology operations.',
+      a: 'Our core practice areas focus on Pharma Clinical Systems (GxP/HIPAA), BFSI Risk Graphs (AML/KYC and underwriting), and Semantic & Kinetic Ontology operations.',
     },
   ],
   Scope: [
     {
       q: 'Can we start with a focused bootcamp before enterprise rollout?',
-      a: 'Yes. Every scope moves from focused Pilot validation on live data to Business Unit production and federated enterprise governance across all 04 Governance Pillars.',
+      a: 'Yes. Every scope moves from focused pilot validation on live data to business unit production and federated enterprise governance across all four governance pillars.',
     },
     {
       q: 'How do you connect hybrid Cloud Lakehouses without duplication?',
-      a: 'We configure Data Connection Virtual Tables, HyperAuto schema synthesis, and managed Spark transforms to synchronize Foundry Datasets with zero copy sprawl.',
+      a: 'We configure Data Connection Virtual Tables, HyperAuto schema synthesis, and managed Spark transforms to synchronize Foundry Datasets without creating redundant copies.',
     },
   ],
   Delivery: [
@@ -40,17 +40,17 @@ const FAQ_DATA: Record<FaqCategory, Array<{ q: string; a: string }>> = {
     },
     {
       q: 'How are AIP Logic workflows validated before production?',
-      a: 'Every AIP Logic workflow uses Vector Store RAG filtered by Ontology permissions, passes automated AIP Evals suites, and enforces human approval gates.',
+      a: 'Every AIP Logic workflow uses Vector Store RAG filtered by Ontology permissions, passes automated regression suites in AIP Evals, and enforces human approval gates.',
     },
   ],
   Governance: [
     {
       q: 'How are cloud compute and LLM costs governed?',
-      a: 'Platform Governance enforces project intake triage, FinOps budget thresholds, Data Health checks, and granular spark/model usage attribution.',
+      a: 'Platform governance requires project intake triage, FinOps budget thresholds, Data Health checks, and granular attribution of Spark and model usage.',
     },
     {
       q: 'How is Zero-Trust RBAC enforced across ontologies?',
-      a: 'Mandatory Access Controls, row-level security markings, IAM/SSO federation, and immutable Audit Logs guarantee 100% Audit Lineage & RBAC across every Action.',
+      a: 'Mandatory Access Controls, row-level security markings, IAM/SSO federation, and immutable audit logs guarantee 100% Audit Lineage & RBAC for every action.',
     },
   ],
   Legal: [
@@ -60,7 +60,7 @@ const FAQ_DATA: Record<FaqCategory, Array<{ q: string; a: string }>> = {
     },
     {
       q: 'Are the benchmarks shown in the interactive simulator live client data?',
-      a: 'Simulator scenarios are interactive architecture models designed to demonstrate resilience patterns; Palantir, Foundry, and AIP are trademarks of Palantir Technologies Inc.',
+      a: 'Simulator scenarios are interactive architecture models designed to demonstrate resilience patterns. Palantir, Foundry, and AIP are trademarks of Palantir Technologies Inc.',
     },
   ],
 };

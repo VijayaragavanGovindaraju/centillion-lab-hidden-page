@@ -138,7 +138,7 @@ function StoryPlayer({ dismiss, selectOffering }: StoryNavigation & { dismiss: (
     </div>
     <footer className="story-bar">
       <button aria-label="Previous story" disabled={!index} onClick={()=>step(-1)}>←</button>
-      <span className="story-help">Tap sides or swipe / Hold to pause</span>
+      <span className="story-help">Tap either side or swipe · Hold to pause</span>
       <button className="story-action" onClick={explore}>{slide.action} ↗</button>
       <button aria-label={last?'Replay stories':'Next story'} onClick={()=>last?setIndex(0):step(1)}>{last?'↺':'→'}</button>
     </footer>

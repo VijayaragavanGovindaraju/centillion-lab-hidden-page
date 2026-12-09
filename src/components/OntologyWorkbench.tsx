@@ -278,8 +278,8 @@ export function OntologyWorkbench({
       `READ   ${node.id} @ ${rate} events/sec`,
       `CHECK  Validated ${Object.keys(node.fields).join(', ')}`,
       `BIND   ${action.parents.join(' + ')}`,
-      `APPLY  ${action.id} against workspace snapshot`,
-      'COMMIT Action recorded in simulated audit log',
+      `APPLY  ${action.id} against the workspace snapshot`,
+      'COMMIT Action recorded in the simulated audit log',
     ]);
   }
 
@@ -760,7 +760,7 @@ export function OntologyWorkbench({
                   </div>
                   <pre className="ds-drawer-pre" role="log">
                     {trace.lines.join('\n') ||
-                      `SESSION  Simulated workspace ready\nNODE     ${node.id} (${node.parents.length} upstream parents)\nACTION   Click Execute AIP action to run trace.`}
+                      `SESSION  Simulated workspace ready\nNODE     ${node.id} (${node.parents.length} upstream parents)\nACTION   Click Execute AIP action to run the trace.`}
                   </pre>
                 </div>
               </div>

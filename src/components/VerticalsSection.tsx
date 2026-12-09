@@ -22,14 +22,14 @@ const PRACTICE_QUOTES = [
     code: 'BF',
     role: 'BFSI Fraud & Risk Engineering',
     quote:
-      'High-concurrency streaming bound directly to BFSI Risk Graphs and Enterprise Ontology gives investigators real-time scoring with deterministic trails.',
+      'High-concurrency streaming bound directly to BFSI Risk Graphs and the Enterprise Ontology gives investigators real-time scoring with deterministic audit trails.',
     outcome: '04 Governance Pillars · 10 Core Modules',
   },
   {
     code: 'ON',
     role: 'Semantic & Kinetic Ontology',
     quote:
-      'Data, Logic, Action, and Security across the 5-Layer Foundry Stack keep AIP Logic & Evals, Workshop, and OSDK apps synchronized on one living state.',
+      'Data, Logic, Action, and Security across the 5-Layer Foundry Stack keep AIP Logic, AIP Evals, Workshop, and OSDK apps synchronized with a shared state.',
     outcome: '100% Audit Lineage & RBAC across all workspaces',
   },
 ] as const;
@@ -68,7 +68,7 @@ export function VerticalsSection() {
             </h2>
 
             <p className="ds-type-lead ds-section-sub">
-              Reference blueprints tailored for Pharma Clinical Systems, BFSI Risk Graphs, and the
+              These reference blueprints cover Pharma Clinical Systems, BFSI Risk Graphs, and the
               5-Layer Semantic &amp; Kinetic Ontology.
             </p>
           </div>
@@ -160,7 +160,7 @@ export function VerticalsSection() {
                     </div>
 
                     <span className="ds-type-micro block mb-2">
-                      Hover to preview · Click to inspect use case
+                      Hover to preview · Click to inspect the use case
                     </span>
 
                     <div className="ds-case-list">

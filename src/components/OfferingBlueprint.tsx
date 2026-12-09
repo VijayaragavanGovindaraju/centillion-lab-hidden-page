@@ -37,7 +37,7 @@ export function OfferingBlueprint({
         ))}
       </div>
 
-      <ol className="ds-blueprint-list" aria-label="Architecture stages accordion">
+      <ol className="ds-blueprint-list" aria-label="Architecture stage accordion">
         {project.architectureFlow.map((step, index) => {
           const isOpen = stage === index;
           return (

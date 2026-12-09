@@ -8,7 +8,7 @@ const MANIFESTO_TOKENS = [
   { text: 'implement', paren: false },
   { text: 'Palantir', paren: false },
   { text: 'Foundry', paren: false },
-  { text: '& AIP', paren: false },
+  { text: 'and Palantir AIP', paren: false },
   { text: 'to', paren: false },
   { text: 'fuse', paren: false },
   { text: 'data,', paren: false },
@@ -25,7 +25,7 @@ const MANIFESTO_TOKENS = [
   { text: '—', paren: false },
   { text: 'enabling', paren: false },
   { text: 'constraint-aware', paren: false },
-  { text: 'decisioning,', paren: false },
+  { text: 'decision-making,', paren: false },
   { text: 'auditable', paren: false },
   { text: 'outcomes,', paren: false },
   { text: 'and', paren: false },
@@ -49,21 +49,21 @@ const STALL_LEDGER = [
   },
   {
     day: 'Day 03',
-    stage: 'Ungoverned RAG retrieval without RBAC trace',
+    stage: 'Ungoverned RAG retrieval without an RBAC trace',
     hours: 46,
     cost: 34200,
     status: 'Compliance hold',
   },
   {
     day: 'Day 04',
-    stage: 'Unbounded Spark & GPU cluster compute spike',
+    stage: 'Unbounded spike in Spark and GPU cluster compute',
     hours: 68,
     cost: 52800,
     status: 'FinOps overrun',
   },
   {
     day: 'Day 05',
-    stage: 'Pilot stalls between lab and production gate',
+    stage: 'Pilot stalls between the lab and the production gate',
     hours: 92,
     cost: 74500,
     status: 'Zero ownership',
@@ -271,7 +271,7 @@ export function IntroStatement() {
               <span className="font-mono text-xs font-semibold uppercase">CENTILLION LABS</span>
               <div>
                 <strong className="block text-sm font-medium">
-                  Palantir Foundry &amp; AIP with 100% Audit Lineage &amp; RBAC
+                  Palantir Foundry and Palantir AIP with 100% Audit Lineage &amp; RBAC
                 </strong>
                 <span className="font-mono text-[11px] opacity-80">
                   Zero-trust RBAC · Replayable lineage · Internal handover

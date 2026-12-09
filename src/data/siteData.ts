@@ -2,12 +2,12 @@ export const siteData = {
   ui: {
     search: "Search // CMD+K",
     searchTitle: "Global intelligence search",
-    searchPlaceholder: "Search industries, offerings, nodes, capabilities or scenarios…",
+    searchPlaceholder: "Search industries, offerings, nodes, capabilities, or scenarios…",
     close: "[ Close × ]",
     inspector: "Centillion Labs // Reference inspector",
     simulator: "[ Jump to simulator ↗ ]",
     addToScope: "[ Add to scope brief + ]",
-    noResults: "No matching results.",
+    noResults: "No matches found.",
     tabs: ["01 // AIP & Ontology", "02 // Governance & FinOps"],
     globe: ["ONTOLOGY_CORE // ACTIVE", "PALANTIR_AIP // PRODUCTION"],
     searchGroups: {
@@ -33,17 +33,17 @@ export const siteData = {
       { id: "Enforce RBAC Quota", kind: "action", parents: ["Governance Policy", "Platform FinOps"], rate: 8, fields: { cluster_id: "uuid", clearance: "string", audit_log: "uuid" } },
     ] satisfies LineageNode[],
     scenarios: [
-      { name: "Cold-Chain Constraint", event: "Biologics distribution lane flags excursion boundary", action: "ReallocateCohort()", objects: 14200, baseline: [286, 184, 89], target: [78, 139, 98] },
-      { name: "Cloud FinOps Guardrail", event: "Distributed Spark workload approaches budget ceiling", action: "EnforceRBACQuota()", objects: 6840, baseline: [210, 462, 84], target: [112, 271, 97] },
-      { name: "Ontology RBAC Audit", event: "Security marking policy update spans federated workspaces", action: "VerifyMarkings()", objects: 23510, baseline: [168, 158, 71], target: [92, 142, 99] },
-      { name: "Clinical Cohort Triage", event: "Trial protocol update triggers cohort re-indexing", action: "AIP Logic & Evals", objects: 8100, baseline: [380,210,88], target: [125,167,99] },
-      { name: "BFSI Risk Triage", event: "Counterparty event volume spikes in AML review queue", action: "OSDK", objects: 52000, baseline: [145,340,91], target: [48,278,98] },
-      { name: "Data Pipeline Sync", event: "Multi-source federation requires Vector Store re-index", action: "SyncOntology()", objects: 32100, baseline: [420,260,92], target: [128,220,99] },
+      { name: "Cold-Chain Constraint", event: "A biologics distribution lane flags an excursion boundary.", action: "ReallocateCohort()", objects: 14200, baseline: [286, 184, 89], target: [78, 139, 98] },
+      { name: "Cloud FinOps Guardrail", event: "A distributed Spark workload approaches its budget ceiling.", action: "EnforceRBACQuota()", objects: 6840, baseline: [210, 462, 84], target: [112, 271, 97] },
+      { name: "Ontology RBAC Audit", event: "A security marking policy update spans federated workspaces.", action: "VerifyMarkings()", objects: 23510, baseline: [168, 158, 71], target: [92, 142, 99] },
+      { name: "Clinical Cohort Triage", event: "A trial protocol update triggers cohort reindexing.", action: "AIP Logic & Evals", objects: 8100, baseline: [380,210,88], target: [125,167,99] },
+      { name: "BFSI Risk Triage", event: "Counterparty event volume spikes in the AML review queue.", action: "OSDK", objects: 52000, baseline: [145,340,91], target: [48,278,98] },
+      { name: "Data Pipeline Sync", event: "Multisource federation requires reindexing the Vector Store.", action: "SyncOntology()", objects: 32100, baseline: [420,260,92], target: [128,220,99] },
     ],
     scales: [
       { name: "Pilot", topology: "Single workspace / isolated sandbox", rollout: "One domain, sampled source data, manual promotion", gate: "Domain owner signs off on the pilot acceptance suite." },
-      { name: "Business unit", topology: "Department workspace / staged production", rollout: "Connected departmental sources, canary rollout", gate: "Pass workload SLOs and validate RBAC with the department steward." },
-      { name: "Enterprise", topology: "Federated domains / multi-environment production", rollout: "Phased domain onboarding with a shared governance plane", gate: "Approve cross-domain access, budget ceilings and rollback rehearsals." },
+      { name: "Business unit", topology: "Department workspace / staged production", rollout: "Connected departmental sources, canary rollout", gate: "Meet workload SLOs and validate RBAC with the department steward." },
+      { name: "Enterprise", topology: "Federated domains / multi-environment production", rollout: "Phased domain onboarding with a shared governance plane", gate: "Approve cross-domain access, budget ceilings, and rollback rehearsals." },
     ],
     policies: ["Zero-Trust RBAC", "Automated FinOps Guardrails", "Intake Value Gate"],
     presets: [
@@ -53,10 +53,10 @@ export const siteData = {
     ],
   },
   blueprintDeliverables: {
-    '01': ['Ontology schema, Object types, and Link definitions.', 'Replayable Spark pipelines and Time Series syncs.', 'AIP Logic workflows, AIP Evals, and Vector Store RAG.', 'Workshop and OSDK production apps with full RBAC.'],
+    '01': ['Ontology schema, Object types, and Link definitions.', 'Replayable Spark pipelines and time-series synchronization.', 'AIP Logic workflows, AIP Evals, and Vector Store RAG.', 'Workshop and OSDK production apps with full RBAC.'],
     '02': ['Decision-first roadmap tied to live enterprise data.', 'Cloud Lakehouse federation and Data Connection design.', 'Security markings, model risk gates, and eval criteria.', 'Feasibility validation without multi-quarter slideware.'],
-    '03': ['Hands-on bootcamp delivery on real domain datasets.', 'Structured co-delivery with internal product teams.', 'Reusable CI/CD templates, branching, and runbooks.', 'Full technical ownership transferred to client engineers.'],
-    '04': ['04 Governance Pillars enforced across business units.', 'Granular Ontology RBAC and security markings audit.', 'FinOps budget ceilings and pipeline health monitoring.', 'Intake triage and enterprise value-tracking cadence.'],
+    '03': ['Hands-on bootcamp delivery on real domain datasets.', 'Structured co-delivery with internal product teams.', 'Reusable CI/CD templates, branching, and runbooks.', 'Transfer of full technical ownership to client engineers.'],
+    '04': ['04 Governance Pillars enforced across business units.', 'Audit of granular Ontology RBAC and security markings.', 'FinOps budget ceilings and pipeline health monitoring.', 'Intake triage and enterprise value-tracking cadence.'],
   },
   profile: {
     name: "Centillion Labs",
@@ -65,7 +65,7 @@ export const siteData = {
     status: "CENTILLION LABS // GREEN BOOK ARCHITECTURE",
     headline: "Operational intelligence at mission speed.",
     summary:
-      "Palantir turns complex, dynamic data into decisive action for organisations that can’t afford to guess - whether coordinating field operations, orchestrating supply chains, or managing critical infrastructure. We help implement Palantir to fuse data, models, and workflows into a single operating picture, enabling scenario planning, constraint-aware decisioning, and auditable outcomes. The result is a living decision platform that adapts to real-world change, empowers front-line teams, and meets the highest bars for security and accountability.",
+      "Palantir turns complex, dynamic data into decisive action for organizations that can’t afford to guess—whether coordinating field operations, orchestrating supply chains, or managing critical infrastructure. We help implement Palantir Foundry and Palantir AIP to fuse data, models, and workflows into a single operating picture, enabling scenario planning, constraint-aware decision-making, and auditable outcomes. The result is a living decision platform that adapts to real-world change, empowers frontline teams, and meets the highest standards for security and accountability.",
   },
 
   nav: [
@@ -79,12 +79,12 @@ export const siteData = {
     {
       id: "PHARMA",
       tab: "Pharma & Life Sciences",
-      layers: ["Workshop · Slate · Contour · OSDK", "Elastic Spark & Time Series pipelines", "Clinical Actions · AIP Logic & Evals", "Foundry Datasets · Object Storage V2 · Vector Store", "Data Connection · HyperAuto · IAM / SSO & Lineage"],
+      layers: ["Workshop · Slate · Contour · OSDK", "Elastic Spark & Time Series pipelines", "Clinical Actions · AIP Logic & Evals", "Foundry Datasets · Object Storage V2 · Vector Store", "Data Connection · HyperAuto · IAM/SSO & Lineage"],
       code: "VERTICAL-01 // PHARMA & LIFE SCIENCES",
       title: "Centillion Labs Pharma & Life Sciences Architecture",
       headline: "GxP-Ready Clinical, R&D & Cold-Chain Intelligence",
       summary:
-        "Centillion Labs implements Palantir Foundry & AIP to unify clinical trial systems, lab telemetry, and cold-chain workflows into a governed Ontology with full GxP audit lineage and RBAC.",
+        "Centillion Labs implements Palantir Foundry and Palantir AIP to unify clinical trial systems, lab telemetry, and cold-chain workflows into a governed Ontology with full GxP audit lineage and RBAC.",
 
       useCases: [
         {
@@ -113,7 +113,7 @@ export const siteData = {
       metrics: [
         "FOUNDRY LAYERS: 05 DEPLOYED",
         "LINEAGE & RBAC: 100% AUDITED",
-        "COMPLIANCE: GxP / HIPAA",
+        "COMPLIANCE: GxP/HIPAA",
       ],
     },
 
@@ -168,7 +168,7 @@ export const siteData = {
       headline:
         "Semantic & Kinetic Ontology: Data, Logic, Action, Security",
       summary:
-        "Mapped directly to the Palantir Green Book, Centillion Labs unifies Data, Logic, Action, and Security across all 05 Foundry Layers and 10 Core Modules for living enterprise decisioning.",
+        "Centillion Labs follows the Palantir Green Book to unify Data, Logic, Action, and Security across all five Foundry layers and 10 core modules, supporting enterprise decision-making as conditions change.",
 
       useCases: [
         {
@@ -195,7 +195,7 @@ export const siteData = {
       action: "Pillar 01 // Execution",
       targetSystem: "OFFERING-01",
       summary:
-        "Centillion Labs deploys Palantir Foundry & AIP in production—building Semantic & Kinetic Ontologies, Spark pipelines, Workshop apps, and OSDK frontends.",
+        "Centillion Labs deploys Palantir Foundry and Palantir AIP in production, building Semantic & Kinetic Ontologies, Spark pipelines, Workshop apps, and OSDK frontends.",
       metrics: [
         "FOUNDRY LAYERS: 05",
         "CORE MODULES: 10",
@@ -208,7 +208,7 @@ export const siteData = {
       action: "Pillar 02 // Roadmaps",
       targetSystem: "OFFERING-02",
       summary:
-        "Centillion Labs aligns Cloud Lakehouses and Ontology strategy with measurable operational decisions—validating feasibility directly on live enterprise data.",
+        "Centillion Labs aligns Cloud Lakehouses and Ontology strategy with measurable operational decisions—validating feasibility against live enterprise data.",
       metrics: [
         "ONTOLOGY: DATA · LOGIC",
         "STRATEGY: EXECUTION-READY",
@@ -221,7 +221,7 @@ export const siteData = {
       action: "Pillar 03 // Acceleration",
       targetSystem: "OFFERING-03",
       summary:
-        "Centillion Labs pairs hands-on bootcamp delivery with structured engineering transfer so internal teams own and scale Palantir Foundry & AIP independently.",
+        "Centillion Labs pairs hands-on bootcamp delivery with a structured engineering handover so internal teams own and scale Palantir Foundry and Palantir AIP independently.",
       metrics: [
         "TRANSFER: INTERNALIZED",
         "APPS: WORKSHOP & OSDK",
@@ -234,7 +234,7 @@ export const siteData = {
       action: "Pillar 04 // Guardrails",
       targetSystem: "OFFERING-04",
       summary:
-        "Centillion Labs enforces the 04 Governance Pillars—Ontology security markings, branching & Data Lineage, AIP Logic & Evals, and FinOps guardrails.",
+        "Centillion Labs enforces the four governance pillars: Ontology security markings, branching and Data Lineage, AIP Logic and AIP Evals, and FinOps guardrails.",
       metrics: [
         "GOVERNANCE PILLARS: 04",
         "AUDIT & RBAC: 100%",
@@ -250,7 +250,7 @@ export const siteData = {
       category: "5-LAYER GREEN BOOK & ONTOLOGY ENGINEERING",
       status: "PRODUCTION",
       description:
-        "Centillion Labs deploys Palantir Foundry and AIP from bootcamp to production across Pharma Clinical Systems and BFSI Risk Graphs—uniting Data, Logic, Action, and Security.",
+        "Centillion Labs deploys Palantir Foundry and Palantir AIP from bootcamp to production across Pharma Clinical Systems and BFSI Risk Graphs, uniting Data, Logic, Action, and Security.",
 
       tech: [
         "Palantir Foundry",
@@ -300,7 +300,7 @@ export const siteData = {
       category: "CO-DELIVERY & ENGINEERING HANDOVER",
       status: "ACTIVE",
       description:
-        "Centillion Labs embeds alongside your engineering teams—accelerating Palantir Foundry & AIP adoption from initial bootcamps to autonomous multi-team OSDK and pipeline ownership.",
+        "Centillion Labs works alongside your engineering teams to accelerate adoption of Palantir Foundry and Palantir AIP, from initial bootcamps to independent ownership of OSDK apps and pipelines across teams.",
 
       tech: [
         "Data Pipelines & Time Series",
@@ -325,7 +325,7 @@ export const siteData = {
       category: "04 GOVERNANCE PILLARS & 100% LINEAGE",
       status: "ENFORCED",
       description:
-        "Centillion Labs establishes the guardrails required to scale Palantir Foundry & AIP enterprise-wide: granular RBAC security markings, Data Lineage, AIP Logic & Evals, and FinOps.",
+        "Centillion Labs establishes the guardrails required to scale Palantir Foundry and Palantir AIP enterprise-wide: granular RBAC and security markings, Data Lineage, AIP Logic and AIP Evals, and FinOps.",
 
       tech: [
         "100% Audit Lineage & RBAC",
@@ -336,7 +336,7 @@ export const siteData = {
       ],
 
       architectureFlow: [
-        "IAM / SSO & MARKINGS",
+        "IAM/SSO & MARKINGS",
         "DATA LINEAGE & HEALTH",
         "AIP EVALS & GUARDRAILS",
         "FINOPS & VALUE AUDIT",
@@ -361,7 +361,7 @@ export const siteData = {
         {
           "name": "Contour",
           "scope": 2,
-          "impact": "Run no-code cohort slicing and billionaire-row dataset exploration with upstream lineage."
+          "impact": "Slice cohorts and explore datasets with billions of rows using no-code tools and upstream lineage."
         },
         {
           "name": "Quiver",
@@ -376,7 +376,7 @@ export const siteData = {
         {
           "name": "OSDK",
           "scope": 2,
-          "impact": "Expose typed Objects, Links, and Actions cleanly to external React and Python apps."
+          "impact": "Use the Ontology SDK (OSDK) to expose typed objects, links, and actions to external React and Python apps."
         }
       ]
     },
@@ -390,7 +390,7 @@ export const siteData = {
         {
           "name": "Data Pipelines & Time Series",
           "scope": 3,
-          "impact": "Version PySpark and SQL transforms alongside high-frequency Time Series synchronization."
+          "impact": "Version PySpark and SQL transforms alongside high-frequency time-series synchronization."
         },
         {
           "name": "Dataset Branching & CI/CD",
@@ -419,7 +419,7 @@ export const siteData = {
         {
           "name": "AIP Logic & Evals",
           "scope": 4,
-          "impact": "Gate deterministic LLM workflows with regression eval suites and Ontology permissions."
+          "impact": "Gate deterministic LLM workflows with regression suites in AIP Evals and Ontology permissions."
         },
         {
           "name": "TypeScript & Python Functions",
@@ -437,7 +437,7 @@ export const siteData = {
         {
           "name": "Object Storage V2",
           "scope": 3,
-          "impact": "Serve low-latency indexed Ontology reads and transactional write-back at enterprise scale."
+          "impact": "Serve low-latency, indexed Ontology reads and transactional write-back at enterprise scale."
         },
         {
           "name": "Vector Store RAG",
@@ -457,7 +457,7 @@ export const siteData = {
         {
           "name": "External Integrations & Governance",
           "scope": 5,
-          "impact": "Enforce IAM / SSO federation, Data Lineage, Data Health checks, and Developer Console access."
+          "impact": "Enforce IAM/SSO federation, Data Lineage, Data Health checks, and Developer Console access."
         },
         {
           "name": "Data Connection",
@@ -472,7 +472,7 @@ export const siteData = {
         {
           "name": "Data Governance & Markings",
           "scope": 5,
-          "impact": "Apply Mandatory Access Controls, row-level markings, and Spark / LLM FinOps guardrails."
+          "impact": "Apply Mandatory Access Controls, row-level markings, and FinOps guardrails for Spark and LLMs."
         }
       ]
     },
@@ -482,7 +482,7 @@ export const siteData = {
         {
           "name": "Pharma Clinical Systems",
           "scope": 0,
-          "impact": "Harmonize trial repositories, lab biomarkers, and batch release under GxP / HIPAA lineage."
+          "impact": "Harmonize trial repositories, lab biomarkers, and batch release under GxP/HIPAA lineage."
         },
         {
           "name": "Pharmacovigilance Triage",
@@ -492,12 +492,12 @@ export const siteData = {
         {
           "name": "Cold-Chain Logistics Ontology",
           "scope": 0,
-          "impact": "Monitor distribution lanes and run Vertex what-if constraint mitigation side by side."
+          "impact": "Monitor distribution lanes while running what-if simulations in Vertex to evaluate ways to mitigate constraints."
         },
         {
           "name": "BFSI Risk Graphs",
           "scope": 1,
-          "impact": "Connect ISO-20022 streams and counterparty networks for real-time AML / KYC resolution."
+          "impact": "Connect ISO-20022 streams and counterparty networks for real-time AML/KYC resolution."
         },
         {
           "name": "Credit & Claims AIP",
@@ -507,7 +507,7 @@ export const siteData = {
         {
           "name": "Cloud Lakehouses",
           "scope": 3,
-          "impact": "Unify Snowflake, Databricks, and object stores into Palantir Foundry without siloed sprawl."
+          "impact": "Unify Snowflake, Databricks, and object stores into Palantir Foundry without creating more data silos."
         }
       ]
     },
@@ -517,7 +517,7 @@ export const siteData = {
         {
           "name": "Foundry & AIP Deployment",
           "scope": 2,
-          "impact": "Deliver end-to-end Ontology pipelines, AIP Logic & Evals, Workshop, and OSDK apps."
+          "impact": "Deliver end-to-end Ontology pipelines, AIP Logic workflows, AIP Evals, and apps built with Workshop and OSDK."
         },
         {
           "name": "Data & AI Strategy",
@@ -532,7 +532,7 @@ export const siteData = {
         {
           "name": "Palantir Platform Governance",
           "scope": 5,
-          "impact": "Establish the 04 Governance Pillars, 100% Audit Lineage & RBAC, and FinOps controls."
+          "impact": "Establish the four governance pillars, 100% Audit Lineage & RBAC, and FinOps controls."
         }
       ]
     }
@@ -543,15 +543,15 @@ export const siteData = {
 
     "PALANTIR GREEN BOOK ONTOLOGY // Unifying Data, Logic, Action, and Security for Pharma Clinical Systems & BFSI Risk Graphs",
 
-    "BOOTCAMP TO PRODUCTION // Rapid co-delivery transfer across Foundry & AIP Deployment, Strategy, Enablement & Governance",
+    "BOOTCAMP TO PRODUCTION // Rapid co-delivery and handover across Foundry & AIP Deployment, Strategy, Enablement, and Governance",
 
     "CENTILLION LABS GOVERNANCE // Enforcing 04 Governance Pillars with 100% Audit Lineage & RBAC and FinOps controls",
   ],
 
   contact: {
-    heading: "INITIATE CENTILLION LABS ENGAGEMENT",
+    heading: "START AN ENGAGEMENT WITH CENTILLION LABS",
     subheading:
-      "Deploy Palantir Foundry & AIP from ambition to production with Centillion Labs architects.",
+      "Take Palantir Foundry and Palantir AIP from initial plans to production with Centillion Labs architects.",
     email: "connect@centillionlabs.com",
     github: "github.com",
     linkedin: "",
@@ -581,10 +581,10 @@ export const scopes = [
     goal: 'Federate or ingest hybrid Cloud Lakehouses into Object Storage V2 without duplication.' },
   { name: 'AIP Logic, Evals & Vector Store', projects: ['01','04'], integration: 'Vector Store RAG embeddings, AIP Logic functions, and automated AIP Evals.',
     governance: 'Restrict retrieval by user entitlements, validate eval suites, and log every LLM decision.',
-    goal: 'Ship deterministic AI agents bound cleanly to Ontology permissions and human review gates.' },
-  { name: 'Palantir Platform Governance', projects: ['04','03'], integration: 'IAM / SSO, Data Lineage, Developer Console, and FinOps usage telemetry.',
-    governance: 'Operate the 04 Governance Pillars: RBAC markings, branching standards, AIP Evals, FinOps.',
-    goal: 'Scale Palantir Foundry & AIP enterprise-wide with 100% Audit Lineage & RBAC.' },
+    goal: 'Ship deterministic AI agents subject to Ontology permissions and human review gates.' },
+  { name: 'Palantir Platform Governance', projects: ['04','03'], integration: 'IAM/SSO, Data Lineage, Developer Console, and FinOps usage telemetry.',
+    governance: 'Apply the four governance pillars: RBAC markings, branching standards, AIP Evals, and FinOps.',
+    goal: 'Scale Palantir Foundry and Palantir AIP enterprise-wide with 100% Audit Lineage & RBAC.' },
 ];
 
 export interface LineageNode {
@@ -616,7 +616,7 @@ export const architectures = [
   { name:'Green Book 5-Layer sync', scenario:5, scope:2, flow:siteData.verticals[2].useCases[0].architecture,
     nodes:[...branch('Cloud Lakehouses','HyperAuto','Palantir Foundry','dataset_id','AIP Logic & Evals'),
       ...branch('Vector Store RAG','Data Connection','Enterprise Ontology','object_id','OSDK')] },
-  { name:'Governance & FinOps RBAC', scenario:1, scope:5, flow:'IAM / SSO + FinOps Telemetry → Governance Policy → 100% Audit Lineage & RBAC',
+  { name:'Governance & FinOps RBAC', scenario:1, scope:5, flow:'IAM/SSO + FinOps Telemetry → Governance Policy → 100% Audit Lineage & RBAC',
     nodes:[...branch('IAM / SSO Directory','Telemetry & FinOps','Governance Policy','principal_id','Enforce RBAC Quota'),
       ...branch('Audit & Lineage Logs','Data Health Checks','Palantir Foundry','workspace_id','AIP Logic & Evals')] },
 ];

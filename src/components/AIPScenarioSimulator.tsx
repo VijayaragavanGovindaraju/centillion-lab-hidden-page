@@ -95,9 +95,9 @@ function ScenarioRun({ scenario }: { scenario: (typeof scenarios)[number] }) {
     `ONTOLOGY_SYNC: ${objects.toLocaleString('en-US')} objects resolved`,
     'POLICY_CHECK: evaluate execution scope and resource quotas',
     `PLAN: stage ${action}`,
-    'CANARY: apply proposed change to sample partition',
+    'CANARY: apply the proposed change to a sample partition',
     'VERIFY: compare canary throughput and cost',
-    'PROMOTE: expand to remaining simulated partitions',
+    'PROMOTE: expand to the remaining simulated partitions',
     'AUDIT: attach policy decisions to the run',
     'COMPLETE: production KPI snapshot recorded',
   ];
@@ -189,7 +189,7 @@ function ScenarioRun({ scenario }: { scenario: (typeof scenarios)[number] }) {
           </div>
 
           <div className="flex flex-wrap items-center gap-2 mb-2">
-            <span className="ds-type-micro">Dominant Result · P95 Latency</span>
+            <span className="ds-type-micro">Dominant Result · P95 latency</span>
             <span className="ds-sticker">
               {isBroken
                 ? 'PIPELINE BROKEN'
@@ -319,7 +319,7 @@ function ScenarioRun({ scenario }: { scenario: (typeof scenarios)[number] }) {
               className="ds-stress-svg"
               viewBox="0 0 600 220"
               role="img"
-              aria-label={`Simulated latency trend for ${scenario.name}, current p95 ${currentLatency} milliseconds`}
+              aria-label={`Simulated latency trend for ${scenario.name}, with current p95 latency of ${currentLatency} milliseconds`}
             >
               <defs>
                 <linearGradient id="ds-stress-fill" x1="0" y1="0" x2="0" y2="1">
@@ -411,7 +411,7 @@ function ScenarioRun({ scenario }: { scenario: (typeof scenarios)[number] }) {
                 min={5}
                 max={95}
                 value={compareSplit}
-                aria-label="Drag to compare baseline before and Centillion after metrics"
+                aria-label="Drag to compare baseline metrics with the Centillion Labs results"
                 className="ds-compare-range"
                 onChange={(e) => {
                   const nextSplit = e.target.valueAsNumber;
@@ -499,7 +499,7 @@ export function AIPScenarioSimulator({
             </h2>
 
             <p className="ds-type-lead ds-section-sub">
-              Drag traffic load past threshold to trigger pipeline backpressure, then self-heal
+              Drag the traffic slider past the threshold to trigger pipeline backpressure, then self-heal
               with Palantir AIP &amp; Centillion Labs.
             </p>
           </div>

@@ -58,10 +58,10 @@ function matchScore(label: string, metadata: string, input: string) {
 }
 
 const BOOT_SEQUENCE = [
-  'centillion-labs-os v4.2 // initializing monochrome shell...',
+  'centillion-labs-os v4.2 // initializing monochrome shell…',
   'mounting ontology_core & lineage_dag        [ OK ]',
   'connecting cloud_lakehouses + foundry_core  [ OK ]',
-  "ready. type 'help', 'theme', 'cat offerings', or 'goto <page>'.",
+  "Ready. Type 'help', 'theme', 'cat offerings', or 'goto <page>'.",
 ];
 
 const QUICK_COMMANDS = [
@@ -186,7 +186,7 @@ export const CommandPalette = memo(function CommandPalette({
               '  goto <page>        ontology | systems | workbench | stress-test | verticals | index | contact',
               '  open <offering>    01 foundry | 02 strategy | 03 enablement | 04 governance',
               '  cat offerings      print all 4 Centillion Labs service pillars',
-              '  run stress-test    dive to scenario lab & execute stress test',
+              '  run stress-test    open the scenario lab and run the stress test',
               '  play               launch Centillion Wrapped (or type `tetris`)',
               '  theme              invert terminal monochrome contrast',
               '  sudo deploy        hidden production kernel easter egg',
@@ -228,7 +228,7 @@ export const CommandPalette = memo(function CommandPalette({
         label: 'run stress-test — Execute pipeline simulation',
         keywords: 'run stress test simulation latency',
         previewTitle: 'RUN STRESS-TEST',
-        previewBody: 'Jumps directly to 04 / 07 Pipeline Stress Test and triggers the live scenario.',
+        previewBody: 'Jumps directly to the Pipeline Stress Test (04 / 07) and triggers the live scenario.',
         run: () => {
           dialog.current?.close();
           jumpTo('stress-test');
@@ -239,7 +239,7 @@ export const CommandPalette = memo(function CommandPalette({
         label: 'play — Centillion Wrapped',
         keywords: 'play wrapped stories replay',
         previewTitle: 'CENTILLION WRAPPED',
-        previewBody: 'Full-screen interactive chapter story across offerings, industries, and stack.',
+        previewBody: 'Full-screen interactive story about the offerings, industries, and technology stack.',
         run: () => {
           dialog.current?.close();
           click('wrapped-launch');
@@ -370,7 +370,7 @@ export const CommandPalette = memo(function CommandPalette({
         label: scenario.name,
         keywords: `${scenario.event} ${scenario.action}`,
         previewTitle: `SCENARIO // ${scenario.name}`,
-        previewBody: `${scenario.event}\nBaseline P95: ${scenario.baseline[0]} ms → Target: ${scenario.target[0]} ms`,
+        previewBody: `${scenario.event}\nBaseline p95 latency: ${scenario.baseline[0]} ms → Target: ${scenario.target[0]} ms`,
         run: () => {
           dialog.current?.close();
           jumpTo('stress-test', () => click(`scenario-option-${i}`));
@@ -406,7 +406,7 @@ export const CommandPalette = memo(function CommandPalette({
         label: ui.engagement,
         keywords: 'brief scope contact mailto',
         previewTitle: 'ENGAGEMENT SCOPE BUILDER',
-        previewBody: 'Jump to Step 03 and focus organization/objective inputs.',
+        previewBody: 'Jump to step 03 and focus the organization and objective fields.',
         run: () => {
           dialog.current?.close();
           jumpTo('contact', () =>
@@ -697,9 +697,9 @@ export const CommandPalette = memo(function CommandPalette({
             ))}
             {!filtered.length && (
               <div role="status" className="p-4 text-xs font-mono m-0 space-y-1.5">
-                <p className="m-0 font-semibold">Unknown command / No matching entries</p>
+                <p className="m-0 font-semibold">Unknown command or no matching entries</p>
                 <p className="m-0 opacity-80">
-                  {error ?? 'Type "help" or press Enter to validate command.'}
+                  {error ?? 'Type "help" or press Enter to validate the command.'}
                 </p>
               </div>
             )}

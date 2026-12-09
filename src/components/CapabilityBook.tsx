@@ -332,7 +332,7 @@ export function CapabilityBook({ ref, onDomainChange }: CapabilityBookProps) {
               <span className="book-cover-badge">CENTILLION LABS // GREEN BOOK EDITION</span>
               <h3 className="book-cover-title">CENTILLION LABS // CAPABILITY MATRIX</h3>
               <p className="text-sm leading-relaxed">
-                {siteData.profile.roleTag}. Drag page corners, click page edges, or select a domain tab above to inspect all 05 Foundry Layers and 10 Core Modules.
+                {siteData.profile.roleTag}. Drag page corners, click page edges, or select a domain tab above to inspect all five Foundry layers and 10 core modules.
               </p>
             </div>
 
@@ -525,7 +525,7 @@ export function CapabilityBook({ ref, onDomainChange }: CapabilityBookProps) {
         </div>
 
         <footer className="book-page-foot">
-          <span className="eyebrow">SCROLL OR SELECT SPEC</span>
+          <span className="eyebrow">SCROLL OR SELECT A SPEC</span>
           <span className="eyebrow">SPREAD 0{domainIdx + 1} / 0{TOTAL_DOMAINS}</span>
         </footer>
       </div>
@@ -554,7 +554,7 @@ export function CapabilityBook({ ref, onDomainChange }: CapabilityBookProps) {
                 {`{01—0${TOTAL_DOMAINS}}`} // VOLUME CLOSED
               </span>
               <p className="text-sm text-[var(--ds-ink-muted)] m-0 mb-4">
-                All {TOTAL_MODULES} Green Book capabilities indexed across 05 Foundry Layers and 10 Core Modules.
+                All {TOTAL_MODULES} Green Book capabilities are indexed across five Foundry layers and 10 core modules.
               </p>
               <button
                 type="button"
@@ -607,7 +607,7 @@ export function CapabilityBook({ ref, onDomainChange }: CapabilityBookProps) {
                     data-cursor="DRAG"
                     className="book-edge-hit"
                     data-dir="prev"
-                    aria-label="Flip to previous page"
+                    aria-label="Flip to the previous page"
                     onClick={flipPrev}
                   />
                 )}
@@ -617,7 +617,7 @@ export function CapabilityBook({ ref, onDomainChange }: CapabilityBookProps) {
                     data-cursor="DRAG"
                     className="book-edge-hit"
                     data-dir="next"
-                    aria-label="Flip to next page"
+                    aria-label="Flip to the next page"
                     onClick={flipNext}
                   />
                 )}

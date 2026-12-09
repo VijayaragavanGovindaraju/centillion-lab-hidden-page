@@ -150,7 +150,7 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="ds-footer ds-footer--dark" aria-label="Centillion Labs Footer">
+    <footer className="ds-footer ds-footer--dark" aria-label="Centillion Labs footer">
       <div className="ds-container">
         <div className="ds-grid items-end pb-10 border-b border-white/15">
           <div className="ds-col-7">
@@ -162,8 +162,8 @@ export function Footer() {
               <span className="kw-marker">ownership?</span>
             </h2>
             <p className="text-sm sm:text-base text-white/75 max-w-xl mt-4 mb-0 leading-relaxed">
-              Centillion Labs deploys Palantir Foundry &amp; AIP that survive real traffic, strict
-              audits, and internal handover—uniting Semantic Ontology and 04 Governance Pillars.
+              Centillion Labs deploys Palantir Foundry and Palantir AIP to handle real traffic, withstand strict
+              audits, and support internal handover by combining Semantic Ontology with four governance pillars.
             </p>
           </div>
 
@@ -292,7 +292,7 @@ export function Footer() {
               </a>
             </p>
             <span className="font-mono text-[11px] tracking-[0.12em] uppercase text-white/60">
-              Booking Q1&apos;27 engagements
+              Booking engagements for Q1 2027
             </span>
           </div>
         </div>
